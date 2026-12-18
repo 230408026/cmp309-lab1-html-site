@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biruni Campus Cinema Club | Contact</title>
+</head>
+<body>
+  <header>
+    <h1>Biruni Campus Cinema Club</h1>
+    <p>Suggest a film, pitch a workshop, or sign up for the next crew.</p>
+  </header>
+
+  <nav aria-label="Site menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Screenings</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Send a message to the club</h2>
+      <p>We read every request during the weekly team meeting.</p>
+
+      <form action="mailto:cinema@campus.example" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Club contact form</legend>
+
+          <p>
+            <label for="applicant-name">Your full name</label><br>
+            <input type="text" id="applicant-name" name="applicant-name" maxlength="70" required>
+          </p>
+
+          <p>
+            <label for="campus-email">Campus email address</label><br>
+            <input type="email" id="campus-email" name="campus-email" placeholder="student@campus.example" required>
+          </p>
+
+          <p>
+            <label for="shoot-date">Date you would like to attend</label><br>
+            <input type="date" id="shoot-date" name="shoot-date" required>
+          </p>
+
+          <p>
+            <label for="role">How would you like to help?</label><br>
+            <select id="role" name="role" required>
+              <option value="">Please select</option>
+              <option value="directing">Directing and storyboarding</option>
+              <option value="editing">Editing and sound</option>
+              <option value="lighting">Lighting and camera</option>
+              <option value="promotion">Poster design and promotion</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="notes">Your note</label><br>
+            <textarea id="notes" name="notes" rows="7" cols="45" maxlength="500" required></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Submit request</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Biruni Campus Cinema Club &mdash; Taylan Emre Timur &copy; 2026</p>
+  </footer>
+</body>
+</html>
